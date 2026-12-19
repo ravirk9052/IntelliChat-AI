@@ -1,0 +1,1 @@
+"""IntelliChat AI backend package."""
