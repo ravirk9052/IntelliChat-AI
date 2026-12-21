@@ -1,7 +1,17 @@
+# Python cache
 __pycache__/
 *.py[cod]
+
+# Virtual environments
 .venv/
 venv/
+
+# Environment files and secrets
 .env
+.env.*
+
+# Test cache
 .pytest_cache/
+
+# Local storage
 storage/

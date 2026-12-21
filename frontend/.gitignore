@@ -1,7 +1,13 @@
+# Dependencies
 node_modules/
+
+# Build output
 dist/
 dist-ssr/
+
+# Local files
 *.local
+
+# Environment files and secrets
 .env
 .env.*
-!.env.example
